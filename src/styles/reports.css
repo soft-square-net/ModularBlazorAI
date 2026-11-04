@@ -1,0 +1,36 @@
+.reports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+}
+
+.reports-grid .report-card {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    padding: 1.25rem;
+    background: #fff;
+    border: 1px solid #e3e6ec;
+    border-left: 4px solid #2f6fed;
+    border-radius: 8px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.reports-grid .report-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(20, 30, 60, .1);
+    border-left-color: #1d4ec0;
+}
+
+.reports-grid .report-card strong {
+    font-size: 1.05rem;
+    color: #0f172a;
+}
+
+.reports-grid .report-card small {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
